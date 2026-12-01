@@ -32,7 +32,7 @@ jobs:
         with:
           content: |-
             CB_VERSION: ${{cloudbees.version}}
-            echo "Date: 2026-12-01T10:28:09.111Z"
+            echo "Date: 2026-12-01T17:41:30.745Z"
             
   deploy-qa:
     needs: build
@@ -48,7 +48,7 @@ jobs:
         with:
           content: |-
             CB_VERSION: ${{cloudbees.version}}
-            echo "Date: 2026-12-01T10:28:09.111Z"
+            echo "Date: 2026-12-01T17:41:30.745Z"
   deploy-prod:
     needs: build
     steps:
@@ -63,4 +63,4 @@ jobs:
         with:
           content: |-
             CB_VERSION: ${{cloudbees.version}}
-            echo "Date: 2026-12-01T10:28:09.111Z"
+            echo "Date: 2026-12-01T17:41:30.745Z"
