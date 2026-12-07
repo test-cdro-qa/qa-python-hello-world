@@ -28,4 +28,4 @@ jobs:
         shell: sh
         run: |
           echo "CB_VERSION: ${{cloudbees.version}}"
-          echo "Date: 2026-12-04T17:49:04.791Z"
+          echo "Date: 2026-12-07T10:04:09.072Z"
