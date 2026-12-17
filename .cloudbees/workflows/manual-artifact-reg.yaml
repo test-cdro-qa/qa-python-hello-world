@@ -11,9 +11,9 @@ jobs:
         id: register
         with:
           name: "cbpautomation/python-hello-world-docker"
-          version: "17.07.01"
-          url: "docker.io/cbpautomation/python-hello-world-docker:17.07.01"
-          digest: "sha256:da088bbf5c8c2a5fdbd386f6fd8bf8145fe4f3c4b19aa8c3e9bd3a80c275dd90"
+          version: "17.10.07"
+          url: "docker.io/cbpautomation/python-hello-world-docker:17.10.07"
+          digest: "sha256:3ec218e6af0145c66bc52a7a61f68bcf12811eae7c773e0c650eef2c9e02033b"
           
       - name: success_valid_env_reg_artifact
         uses: cloudbees-io/register-deployed-artifact@v2
@@ -46,21 +46,21 @@ jobs:
             status=1
           fi
 
-          if [ "${{ steps.getArtifactDetails.outputs.version }}" = "17.07.01" ]; then
+          if [ "${{ steps.getArtifactDetails.outputs.version }}" = "17.10.07" ]; then
             echo "Both versions are same"
           else
             echo "Both versions are not same"
             status=1
           fi
 
-          if [ "${{ steps.getArtifactDetails.outputs.url }}" = "docker.io/cbpautomation/python-hello-world-docker:17.07.01" ]; then
+          if [ "${{ steps.getArtifactDetails.outputs.url }}" = "docker.io/cbpautomation/python-hello-world-docker:17.10.07" ]; then
             echo "Both urls are same"
           else
             echo "Both urls are not same"
             status=1
           fi
 
-          if [ "${{ steps.getArtifactDetails.outputs.digest }}" = "sha256:da088bbf5c8c2a5fdbd386f6fd8bf8145fe4f3c4b19aa8c3e9bd3a80c275dd90" ]; then
+          if [ "${{ steps.getArtifactDetails.outputs.digest }}" = "sha256:3ec218e6af0145c66bc52a7a61f68bcf12811eae7c773e0c650eef2c9e02033b" ]; then
             echo "Both digests are same"
           else
             echo "Both digests are not same"
